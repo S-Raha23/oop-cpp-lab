@@ -1,0 +1,12 @@
+# Compiled C++ programs have no file extension (g++ x.cpp -o rectangle),
+# so: ignore every extensionless file, then un-ignore files with a dot and all folders.
+*
+!*.*
+!*/
+*.out
+
+# Made fresh by every check.sh run
+actual_output.txt
+
+# Model answers written by the mentor, not by me
+reference/
