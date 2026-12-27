@@ -1,0 +1,6 @@
+Asha | age 20 | marks 85.5 | grade B
+invalid marks 150
+Asha | age 20 | marks 92 | grade A
+invalid marks -5
+Ravi | age 19 | marks 0 | grade F
+Ravi has 0
