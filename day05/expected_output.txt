@@ -1,0 +1,14 @@
+Person ctor: Asha
+Student ctor: Asha
+Person ctor: Mr. Rao
+Teacher ctor: Mr. Rao
+---
+Name: Asha | Age: 20
+Roll: 101 | Marks: 88.5
+Name: Mr. Rao | Age: 45
+Subject: Physics | Salary: 55000
+---
+Teacher dtor: Mr. Rao
+Person dtor: Mr. Rao
+Student dtor: Asha
+Person dtor: Asha
