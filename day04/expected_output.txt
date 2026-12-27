@@ -1,0 +1,13 @@
+start: 0
++ Asha (roll 1) joined, count = 1
++ Ravi (roll 2) joined, count = 2
+Invalid marks: 150
+Roll 2: Ravi, marks 90
+in block: 2
+- Ravi left, count = 1
++ Meera (roll 3) joined, count = 2
+Roll 1: Asha, marks 82
+Roll 3: Meera, marks 65
+end: 2
+- Meera left, count = 1
+- Asha left, count = 0
