@@ -1,0 +1,20 @@
+Vehicle ctor: Ferrari
+Car ctor: Ferrari
+SportsCar ctor: Ferrari
+Vehicle ctor: Honda
+Car ctor: Honda
+---
+Vehicle: Ferrari, 4 wheels
+Car: 2 doors
+SportsCar: top speed 320 km/h
+---
+Vehicle: Honda, 4 wheels
+Car: 4 doors
+---
+Vehicle: Ferrari, 4 wheels
+---
+Car dtor: Honda
+Vehicle dtor: Honda
+SportsCar dtor: Ferrari
+Car dtor: Ferrari
+Vehicle dtor: Ferrari
