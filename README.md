@@ -15,3 +15,4 @@ Exercises and small programs from my 20-day object-oriented C++ course. Not a pr
 | 06 | multilevel inheritance, ctor chaining, overriding vs hiding, access modes, diamond | `Vehicle` → `Car` → `SportsCar` |
 | 07 | function and operator overloading, `friend` stream output | `Fraction` with `+ * == <<` and auto-simplify |
 | 08 | runtime polymorphism: virtual, override, vtable, virtual destructor | `Shape` → `Circle`, `Rectangle`, `Triangle` in one `vector<Shape*>` loop |
+| 09 | abstraction: pure virtual functions, abstract classes, interfaces | `PaymentMethod` interface → `Upi`, `Card`, `Cash` behind one `processPayment` |

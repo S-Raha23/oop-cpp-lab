@@ -1,0 +1,19 @@
+UPI asha@upi: paid 300.00
+  order confirmed
+UPI asha@upi: not enough balance
+  order cancelled
+UPI asha@upi: refunded 300.00
+UPI asha@upi: paid 450.00
+  order confirmed
+---
+Card ****4444: paid 800.00
+  order confirmed
+Card ****4444: over the limit
+  order cancelled
+Card ****4444: refunded 200.00
+Card ****4444: paid 300.00
+  order confirmed
+---
+Cash: paid 50.00
+  order confirmed
+Cash: refunded 20.00
