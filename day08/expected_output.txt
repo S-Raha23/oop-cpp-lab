@@ -1,0 +1,15 @@
+Circle, radius 2.00
+  area = 12.57
+Rectangle, 3.00 x 4.00
+  area = 12.00
+Triangle, base 6.00, height 5.00
+  area = 15.00
+total = 39.57
+---
+Circle dtor
+Shape dtor
+Rectangle dtor
+Shape dtor
+Triangle dtor
+Shape dtor
+left in vector: 0

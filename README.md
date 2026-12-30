@@ -14,3 +14,4 @@ Exercises and small programs from my 20-day object-oriented C++ course. Not a pr
 | 05 | inheritance, protected, base-ctor chaining, build/destroy order | `Person` → `Student`, `Teacher` |
 | 06 | multilevel inheritance, ctor chaining, overriding vs hiding, access modes, diamond | `Vehicle` → `Car` → `SportsCar` |
 | 07 | function and operator overloading, `friend` stream output | `Fraction` with `+ * == <<` and auto-simplify |
+| 08 | runtime polymorphism: virtual, override, vtable, virtual destructor | `Shape` → `Circle`, `Rectangle`, `Triangle` in one `vector<Shape*>` loop |
